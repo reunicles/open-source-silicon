@@ -17,6 +17,7 @@
 | Tool | ORFS bazel rules | Bazel rules around OpenROAD-flow-scripts | In development | [The-OpenROAD-Project/bazel-orfs](https://github.com/The-OpenROAD-Project/bazel-orfs) | BSD-3-Clause (permissive) |
 | Tool | Coriolis | Place and route from Sorbonne LIP6, independent of OpenROAD | Mature | [lip6/coriolis](https://github.com/lip6/coriolis) | GPL-2.0 (strong copyleft) |
 | Tool | Qflow | Older digital flow for mature nodes | Silicon-proven (last push 2024-10) | [RTimothyEdwards/qflow](https://github.com/RTimothyEdwards/qflow) | None stated (ask the author) (no license) |
+| Tool | RustEDA | Collection of chip design tools written in Rust for fast checks inside design loops | Early stage | [lab-emi/RustEDA](https://github.com/lab-emi/RustEDA) | Apache-2.0 (permissive) |
 
 ## Synthesis and logic optimization
 

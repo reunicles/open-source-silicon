@@ -17,12 +17,12 @@ Open source projects for designing FPGAs and ASICs, from specification to packag
 | [Security IP and roots of trust](catalog/06-security.md) | 20 | Roots of trust; Cryptographic cores; Security analysis tools |
 | [Analog, mixed-signal and RF](catalog/07-analog-mixed-signal.md) | 43 | Circuit simulators and device models; Schematic, layout and custom design entry; Analog generators, sizing and layout automation; Analog, mixed-signal and RF IP; RF and electromagnetics; Silicon photonics |
 | [PDKs, standard cells, memories and I/O](catalog/08-pdks-cells-memories.md) | 26 | Manufacturable open PDKs; Predictive and academic PDKs (not manufacturable); Standard cells and I/O; Memory compilers |
-| [ASIC implementation: synthesis to GDS and signoff](catalog/09-asic-implementation.md) | 44 | Complete RTL-to-GDS flows; Synthesis and logic optimization; Placement, clock tree and routing; Timing, power and extraction; Physical verification; Design for test; Chip-level harnesses and padframes |
+| [ASIC implementation: synthesis to GDS and signoff](catalog/09-asic-implementation.md) | 45 | Complete RTL-to-GDS flows; Synthesis and logic optimization; Placement, clock tree and routing; Timing, power and extraction; Physical verification; Design for test; Chip-level harnesses and padframes |
 | [FPGA toolchains, fabrics and boards](catalog/10-fpga.md) | 34 | Place, route and bitstream tools; Device databases; Embedded and open FPGA fabrics; Programming, IDEs and project tooling; Datacenter FPGA shells; Open hardware boards and examples |
-| [Package, chiplet assembly, thermal and signal integrity](catalog/11-package-chiplet-thermal.md) | 35 | Chiplet and 3D design tools; Thermal and mechanical analysis; Signal and power integrity; Package layout |
+| [Package, chiplet assembly, thermal and signal integrity](catalog/11-package-chiplet-thermal.md) | 36 | Chiplet and 3D design tools; Thermal and mechanical analysis; Signal and power integrity; Package layout |
 | [Boards, server management and lab bring-up](catalog/12-system-board-software.md) | 18 | PCB design; Mechanical and thermal CAD; Server management firmware; Lab, test and measurement |
 | [Compilers, drivers, firmware and operating systems for CPUs and GPUs](catalog/13-compilers-drivers-os.md) | 81 | CPU compilers, linkers and C libraries; GPU compilers and shader toolchains; AI and tensor compilers; GPU kernel drivers; GPU runtimes and user-space drivers; Fabric, DMA and device drivers; Boot and platform firmware; Operating systems and embedded Linux builders; Performance and debug tools |
-| [AI agents, models and datasets for chip design](catalog/14-ai-for-chip-design.md) | 13 | Agents and copilots; Benchmarks and datasets |
+| [AI agents, models and datasets for chip design](catalog/14-ai-for-chip-design.md) | 22 | Agents and copilots; Benchmarks and datasets |
 | [Shuttles, organizations and further reading](catalog/15-shuttles-communities.md) | 18 | Ways to get silicon made; Organizations; Curated lists |
 <!-- index:end -->
 
@@ -33,12 +33,33 @@ Open source projects for designing FPGAs and ASICs, from specification to packag
 | RTL design, simulation, lint, formal | Strong. Verilator, Yosys, slang, cocotb and SymbiYosys cover most digital work. Full UVM and mixed-language simulation still favor commercial tools. |
 | CPU, interconnect, security IP | Strong. Several RISC-V cores, OpenTitan and Caliptra are in commercial products or silicon. |
 | FPGA implementation | Strong for Lattice iCE40 and ECP5, usable for Gowin, GateMate and Xilinx 7-series. UltraScale+, Versal, Agilex and Stratix need vendor tools. |
-| ASIC RTL-to-GDS at 130 to 180 nm | Usable end to end with open tools and open PDKs. |
+| ASIC RTL-to-GDS at 130 to 180 nm | Usable end to end with open tools and open PDKs. Expect weaker timing, power and wirelength than commercial tools (see [how big the gap is](#how-big-is-the-gap-to-commercial-place-and-route)). |
 | ASIC below 55 nm | OpenROAD supports nodes down to 12 nm, but no manufacturable open PDK exists there, so foundry NDAs and qualified signoff tools are needed. |
 | High-speed PHYs | Weak. There is no production-ready open SerDes, DDR5, HBM, PCIe or UCIe PHY. Plan to license these. |
 | Signoff extraction, timing and DRC/LVS | Open tools exist, but advanced foundries accept only their qualified tools and decks. |
 | Package, thermal, signal integrity | Good solvers, few integrated flows. IHP's assembly kit is the most complete open effort and is early. |
 | GPU drivers and compilers | Strong for AMD and Intel. NVIDIA's kernel modules are open, but its GPU firmware and most of the CUDA stack are not. |
+
+## How big is the gap to commercial place and route?
+
+A December 2026 preprint from Nanjing University and Huawei, [LLM Agents Can Beat Commercial EDA Tool from Scratch](https://arxiv.org/abs/2612.35488), ran OpenROAD, an unnamed commercial flow, and tools written by an AI agent on the same seven RISC-V designs. Each design was built on two academic processes that cannot be manufactured.
+
+| Average over seven designs | OpenROAD | Commercial | Agent-written tools |
+|---|---|---|---|
+| Nangate45: designs that met setup timing | 0 of 7 | 4 of 7 | 6 of 7 |
+| Nangate45: power (mW) | 341.6 | 300.1 | 297.3 |
+| Nangate45: routed wirelength (mm) | 4,854.8 | 3,160.4 | 3,020.4 |
+| ASAP7: designs that met setup timing | 1 of 7 | 6 of 7 | 6 of 7 |
+| ASAP7: power (mW) | 88.0 | 81.3 | 80.8 |
+| ASAP7: routed wirelength (mm) | 1,115.8 | 872.6 | 795.1 |
+
+What this means for someone choosing tools:
+
+- **OpenROAD trails commercial tools on quality.** In this test it used 8 to 14% more power and 28 to 54% more wire. Leave margin in clock and area targets.
+- **Agents can now write useful physical design code.** The authors released [Agentic-EDA](https://github.com/lamda-bbo/Agentic-EDA) under the MIT license. In one side test, the agent did better writing its own tool than working on top of OpenROAD, where slow runs allowed 11 evaluations instead of 42.
+- **It does not remove the need for commercial tools.** Commercial software still did the DRC, extraction, timing and power checks that guided the agent.
+
+Treat the agent result as promising, not settled. The paper is a preprint, the agent wrote a separate tool for each design with 8 to 24 hours of work, timing was checked only at the typical corner, and nothing was fabricated. In its 3D stacking test, seven of eight layouts missed timing.
 
 ## How to read the tables
 

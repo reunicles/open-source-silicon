@@ -23,6 +23,7 @@
 | Tool | TAP-2.5D | Thermally aware chiplet placement | Research (last push 2021-06) | [bu-icsg/TAP-2.5D](https://github.com/bu-icsg/TAP-2.5D) | Apache-2.0 (permissive) |
 | Tool | Chiplet Actuary | Cost model for multi-chiplet systems | Research | [Yinxiao-Feng/chiplet-actuary](https://github.com/Yinxiao-Feng/chiplet-actuary) | MIT (permissive) |
 | Tool | muchiSim | Performance, energy and cost simulator for multi-chip manycores | Research (last push 2024-06) | [PrincetonUniversity/muchiSim](https://github.com/PrincetonUniversity/muchiSim) | Academic use only (Clear BSD variant) (non-commercial) |
+| Tool | TaiWei | 3D IC physical design platform | Research | [CODA-Team/TaiWei](https://github.com/CODA-Team/TaiWei) | BSD-3-Clause (permissive) |
 
 ## Thermal and mechanical analysis
 
