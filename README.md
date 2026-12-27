@@ -98,3 +98,9 @@ GitHub links, last push dates and licenses were checked on 2026-12-27. Where Git
 ## Editing
 
 Add or change rows in [`data/catalog.csv`](data/catalog.csv), then run `python3 scripts/build.py` to regenerate the tables. Don't edit files under `catalog/` by hand.
+
+Anyone can fork this repository or propose a change by pull request. See [CONTRIBUTING.md](CONTRIBUTING.md).
+
+## License
+
+This catalog and its script are under the [MIT license](LICENSE). The projects it links to keep their own licenses.
