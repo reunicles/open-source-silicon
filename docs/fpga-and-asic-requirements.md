@@ -58,7 +58,7 @@ An FPGA design ends in a bitstream for a chip that already exists. An ASIC desig
 
 **Analog or mixed-signal ASIC.** Use the [IIC-OSIC-TOOLS](https://github.com/iic-jku/IIC-OSIC-TOOLS) container, which has Xschem, ngspice, KLayout, Magic, Netgen and the open PDKs installed, with [IHP AnalogAcademy](https://github.com/IHP-GmbH/IHP-AnalogAcademy) as a course.
 
-**Advanced-node ASIC or chiplet.** Use open source for architecture models, RTL, verification, security IP and software. Budget for commercial signoff tools, a foundry PDK under NDA, and licensed SerDes, DDR, HBM and UCIe PHYs. ASAP7 lets you try an OpenROAD flow on a predictive 7 nm process, but it cannot be manufactured.
+**Advanced-node ASIC or chiplet.** Use open source for architecture models, RTL, verification, security IP and software. Budget for commercial signoff tools, a foundry PDK under NDA, and licensed SerDes, DDR, HBM and UCIe PHYs. ASAP7 lets you try an OpenROAD flow on a predictive 7 nm process, but it cannot be manufactured. [OpenPDK](https://github.com/ted-team/openpdk) offers synthetic kits down to 28 nm for practicing with commercial tools, and those cannot be manufactured either.
 
 ## Getting a chip made on an open PDK
 

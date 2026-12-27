@@ -16,14 +16,14 @@ Open source projects for designing FPGAs and ASICs, from specification to packag
 | [Digital IP: interconnect, memory, I/O and chiplet links](catalog/05-interconnect-memory-io.md) | 72 | On-chip buses and NoCs; Caches and coherence; DRAM and flash controllers; PCIe, CXL and host interfaces; Ethernet, networking and fabric; Chiplet and die-to-die; Low-speed peripherals; Common cells, arithmetic and signal processing; Debug, trace and test access |
 | [Security IP and roots of trust](catalog/06-security.md) | 20 | Roots of trust; Cryptographic cores; Security analysis tools |
 | [Analog, mixed-signal and RF](catalog/07-analog-mixed-signal.md) | 43 | Circuit simulators and device models; Schematic, layout and custom design entry; Analog generators, sizing and layout automation; Analog, mixed-signal and RF IP; RF and electromagnetics; Silicon photonics |
-| [PDKs, standard cells, memories and I/O](catalog/08-pdks-cells-memories.md) | 26 | Manufacturable open PDKs; Predictive and academic PDKs (not manufacturable); Standard cells and I/O; Memory compilers |
+| [PDKs, standard cells, memories and I/O](catalog/08-pdks-cells-memories.md) | 27 | Manufacturable open PDKs; Predictive and academic PDKs (not manufacturable); Standard cells and I/O; Memory compilers |
 | [ASIC implementation: synthesis to GDS and signoff](catalog/09-asic-implementation.md) | 45 | Complete RTL-to-GDS flows; Synthesis and logic optimization; Placement, clock tree and routing; Timing, power and extraction; Physical verification; Design for test; Chip-level harnesses and padframes |
 | [FPGA toolchains, fabrics and boards](catalog/10-fpga.md) | 34 | Place, route and bitstream tools; Device databases; Embedded and open FPGA fabrics; Programming, IDEs and project tooling; Datacenter FPGA shells; Open hardware boards and examples |
 | [Package, chiplet assembly, thermal and signal integrity](catalog/11-package-chiplet-thermal.md) | 36 | Chiplet and 3D design tools; Thermal and mechanical analysis; Signal and power integrity; Package layout |
 | [Boards, server management and lab bring-up](catalog/12-system-board-software.md) | 18 | PCB design; Mechanical and thermal CAD; Server management firmware; Lab, test and measurement |
 | [Compilers, drivers, firmware and operating systems for CPUs and GPUs](catalog/13-compilers-drivers-os.md) | 81 | CPU compilers, linkers and C libraries; GPU compilers and shader toolchains; AI and tensor compilers; GPU kernel drivers; GPU runtimes and user-space drivers; Fabric, DMA and device drivers; Boot and platform firmware; Operating systems and embedded Linux builders; Performance and debug tools |
 | [AI agents, models and datasets for chip design](catalog/14-ai-for-chip-design.md) | 22 | Agents and copilots; Benchmarks and datasets |
-| [Shuttles, organizations and further reading](catalog/15-shuttles-communities.md) | 18 | Ways to get silicon made; Organizations; Curated lists |
+| [Shuttles, organizations and further reading](catalog/15-shuttles-communities.md) | 19 | Ways to get silicon made; Organizations; Curated lists |
 <!-- index:end -->
 
 ## Where open source is strong and where it is not
@@ -60,6 +60,15 @@ What this means for someone choosing tools:
 - **It does not remove the need for commercial tools.** Commercial software still did the DRC, extraction, timing and power checks that guided the agent.
 
 Treat the agent result as promising, not settled. The paper is a preprint, the agent wrote a separate tool for each design with 8 to 24 hours of work, timing was checked only at the typical corner, and nothing was fabricated. In its 3D stacking test, seven of eight layouts missed timing.
+
+## Sharing designs without a foundry PDK
+
+Foundry PDKs are usually under NDA, so a published analog layout is often unusable without the original kit. [OpenPDK](https://github.com/ted-team/openpdk) ([paper](https://arxiv.org/abs/2612.38515), December 2026) works around this with synthetic kits that anyone can redistribute.
+
+- **What you get:** a teaching kit and six mock CMOS kits from 180 to 28 nm under the MIT license, with parameterized cells, simulation models, DRC and LVS decks, and a 54-cell standard cell library for each.
+- **When to use it:** teaching, publishing a reproducible analog circuit, or testing a design flow at 28 nm rules without an NDA.
+- **When not to:** the kits do not represent any real foundry process, so results do not predict silicon and the layouts cannot be manufactured.
+- **What you still need:** the kits target commercial tools such as Virtuoso, Spectre and Calibre. For a flow with open tools, use SKY130, GF180MCU or IHP SG13G2, or ASAP7 for advanced-node experiments.
 
 ## How to read the tables
 

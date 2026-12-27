@@ -23,6 +23,7 @@
 | IP | FreePDK45 / Nangate45 | Predictive 45 nm PDK used for benchmarks | Research | [eda.ncsu.edu/freepdk/freepdk45](https://eda.ncsu.edu/freepdk/freepdk45/) | Apache-2.0; bundled cell libraries differ (mixed) |
 | IP | FreePDK15 | Predictive 15 nm FinFET PDK | Research | [eda.ncsu.edu/freepdk/freepdk15](https://eda.ncsu.edu/freepdk/freepdk15/) | BSD-3-Clause; design rule kit CC-BY-NC-SA-4.0 (non-commercial) |
 | IP | FreePDK3 | Predictive 3 nm nanosheet PDK | Research (last push 2021-08) | [ncsu-eda/FreePDK3](https://github.com/ncsu-eda/FreePDK3) | BSD-3-Clause (permissive) |
+| Tool | OpenPDK (Tsinghua) | SDK for building synthetic PDKs for Virtuoso, Spectre and Calibre, with a teaching kit and six mock CMOS kits from 180 to 28 nm; not the open_pdks installer | Research | [ted-team/openpdk](https://github.com/ted-team/openpdk) | MIT (permissive) |
 
 ## Standard cells and I/O
 

@@ -34,3 +34,4 @@
 | List | awesome-opensource-hardware | Tools, generators and reusable designs | In development | [aolofsson/awesome-opensource-hardware](https://github.com/aolofsson/awesome-opensource-hardware) | MIT (permissive) |
 | List | awesome-hwd-tools | Hardware design tools | In development | [TM90/awesome-hwd-tools](https://github.com/TM90/awesome-hwd-tools) | GPL-3.0 (strong copyleft) |
 | List | awesome-digital-ic | Digital IC projects and tutorials | In development | [qninth/awesome-digital-ic](https://github.com/qninth/awesome-digital-ic) | MIT (permissive) |
+| List | awesome-agentic-chip-design | Papers, benchmarks and code on AI agents for chip design | In development | [TileChips/awesome-agentic-chip-design](https://github.com/TileChips/awesome-agentic-chip-design) | CC0-1.0 (permissive) |
