@@ -54,6 +54,7 @@
 
 | IP/Tool | Name | Description | Maturity | Link | LicenseType |
 |---|---|---|---|---|---|
+| Tool | nvdriver | Linux kernel driver for NVIDIA GPUs in Rust. Described as clean-room, but its agent rules call for decompiling the closed NVIDIA driver, so get legal advice before use | In development | [nvdriver/nvdriver](https://github.com/nvdriver/nvdriver) | MIT (permissive) |
 | Tool | Linux DRM drivers | amdgpu, i915, xe, nouveau, nova, panfrost, panthor and msm, in drivers/gpu/drm | Production | [torvalds/linux](https://github.com/torvalds/linux) | GPL-2.0 (strong copyleft) |
 | Tool | NVIDIA open GPU kernel modules | NVIDIA Linux kernel modules; needs closed GSP firmware and user-space libraries | Production | [NVIDIA/open-gpu-kernel-modules](https://github.com/NVIDIA/open-gpu-kernel-modules) | GPL-2.0 or MIT (permissive) |
 | Tool | AMDGPU driver (ROCm DKMS source) | Out-of-tree version of the AMD kernel driver | Production | [ROCm/amdgpu](https://github.com/ROCm/amdgpu) | GPL-2.0 (strong copyleft) |

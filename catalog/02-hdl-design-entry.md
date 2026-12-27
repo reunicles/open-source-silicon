@@ -67,9 +67,9 @@
 
 | IP/Tool | Name | Description | Maturity | Link | LicenseType |
 |---|---|---|---|---|---|
+| Tool | slang-server | SystemVerilog language server built on slang | In development | [hudson-trading/slang-server](https://github.com/hudson-trading/slang-server) | MIT (permissive) |
 | Tool | slang | Fast, highly compliant SystemVerilog compiler front-end and linter | Production | [MikePopoloski/slang](https://github.com/MikePopoloski/slang) | MIT (permissive) |
 | Tool | sv-elab | SystemVerilog elaborator built on slang; bundled in recent Yosys and used by OpenROAD (formerly yosys-slang) | In development | [povik/sv-elab](https://github.com/povik/sv-elab) | ISC (permissive) |
-| Tool | slang-server | SystemVerilog language server built on slang | In development | [hudson-trading/slang-server](https://github.com/hudson-trading/slang-server) | MIT (permissive) |
 | Tool | Verible | SystemVerilog linter, formatter and indexer | Mature | [chipsalliance/verible](https://github.com/chipsalliance/verible) | Apache-2.0 (permissive) |
 | Tool | Surelog | SystemVerilog preprocessor, parser and elaborator | Mature | [chipsalliance/Surelog](https://github.com/chipsalliance/Surelog) | Apache-2.0 (permissive) |
 | Tool | UHDM | Universal Hardware Data Model for exchanging elaborated designs | Mature | [chipsalliance/UHDM](https://github.com/chipsalliance/UHDM) | Apache-2.0 (permissive) |

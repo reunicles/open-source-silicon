@@ -25,10 +25,10 @@
 | Tool | PeakRDL-uvm | Generates a UVM register model from SystemRDL | Mature | [SystemRDL/PeakRDL-uvm](https://github.com/SystemRDL/PeakRDL-uvm) | LGPL-3.0 (weak copyleft) |
 | Tool | RgGen | CSR generator from YAML, TOML, Ruby or spreadsheets to RTL, UVM RAL, C and docs | Mature | [rggen/rggen](https://github.com/rggen/rggen) | MIT (permissive) |
 | Tool | hdl-registers | Fast register code generator for VHDL and SystemVerilog, with C and C++ headers | Mature | [hdl-registers/hdl-registers](https://github.com/hdl-registers/hdl-registers) | BSD-3-Clause (permissive) |
-| Tool | Corsair | Register map generator from JSON or YAML | In development (archived) | [esynr3z/corsair](https://github.com/esynr3z/corsair) | MIT (permissive) |
 | Tool | ORDT | Register RTL, model and doc generator from SystemRDL or JSpec | Mature | [Juniper/open-register-design-tool](https://github.com/Juniper/open-register-design-tool) | Apache-2.0 (permissive) |
 | Tool | OpenTitan regtool / reggen | Hjson register descriptions to RTL, DV and headers; lives in util/reggen of OpenTitan | Production | [lowRISC/opentitan](https://github.com/lowRISC/opentitan) | Apache-2.0 (permissive) |
 | Tool | Kactus2 | Graphical IP-XACT (IEEE 1685) editor for IP packaging and SoC integration | Mature | [kactus2/kactus2dev](https://github.com/kactus2/kactus2dev) | GPL-2.0 (strong copyleft) |
+| Tool | Corsair | Register map generator from JSON or YAML | In development (archived) | [esynr3z/corsair](https://github.com/esynr3z/corsair) | MIT (permissive) |
 
 ## Diagrams and documentation
 
@@ -36,14 +36,15 @@
 |---|---|---|---|---|---|
 | Tool | WaveDrom | Timing diagrams from JSON for specs and datasheets | Mature | [wavedrom/wavedrom](https://github.com/wavedrom/wavedrom) | MIT (permissive) |
 | Tool | bitfield | Register bit-field diagrams from JSON | Mature | [wavedrom/bitfield](https://github.com/wavedrom/bitfield) | MIT (permissive) |
+| Tool | TerosHDL | VS Code HDL IDE with documentation, state-machine viewer and tool integration | Mature | [TerosTechnology/vscode-terosHDL](https://github.com/TerosTechnology/vscode-terosHDL) | GPL-3.0 (strong copyleft) |
 | Tool | Symbolator | Component symbols from HDL source | Mature (last push 2023-02) | [kevinpt/symbolator](https://github.com/kevinpt/symbolator) | MIT (permissive) |
 | Tool | netlistsvg | Draws schematics as SVG from Yosys JSON netlists | Mature (last push 2024-01) | [nturley/netlistsvg](https://github.com/nturley/netlistsvg) | MIT (permissive) |
-| Tool | TerosHDL | VS Code HDL IDE with documentation, state-machine viewer and tool integration | Mature | [TerosTechnology/vscode-terosHDL](https://github.com/TerosTechnology/vscode-terosHDL) | GPL-3.0 (strong copyleft) |
 
 ## Architecture and performance simulators
 
 | IP/Tool | Name | Description | Maturity | Link | LicenseType |
 |---|---|---|---|---|---|
+| Tool | htsim (UEC) | Packet-level simulator from the Ultra Ethernet Consortium | In development | [ultraethernet/uet-htsim](https://github.com/ultraethernet/uet-htsim) | BSD-2-Clause (permissive) |
 | Tool | gem5 | The standard full-system computer architecture simulator | Production | [gem5/gem5](https://github.com/gem5/gem5) | BSD-3-Clause (permissive) |
 | Tool | ChampSim | Trace-based simulator for caches, prefetchers and branch predictors | Mature | [ChampSim/ChampSim](https://github.com/ChampSim/ChampSim) | Apache-2.0 (permissive) |
 | Tool | Sniper | Fast parallel x86 and RISC-V multicore simulator | Mature | [snipersim/snipersim](https://github.com/snipersim/snipersim) | MIT (permissive) |
@@ -55,12 +56,11 @@
 | Tool | Vortex | RISC-V GPGPU with matching RTL and cycle-level simulator | FPGA-proven | [vortexgpgpu/vortex](https://github.com/vortexgpgpu/vortex) | Apache-2.0 (permissive) |
 | Tool | MGPUSim | Multi-GPU simulator built on the Akita engine | Research | [sarchlab/mgpusim](https://github.com/sarchlab/mgpusim) | MIT (permissive) |
 | Tool | Ramulator 2 | Cycle-accurate DRAM simulator covering DDR5, LPDDR5, GDDR6 and HBM3 | Mature | [CMU-SAFARI/ramulator2](https://github.com/CMU-SAFARI/ramulator2) | MIT (permissive) |
-| Tool | DRAMsim3 | Cycle-accurate DRAM simulator with thermal model | Mature (last push 2024-08) | [umd-memsys/DRAMsim3](https://github.com/umd-memsys/DRAMsim3) | MIT (permissive) |
 | Tool | DRAMSys | SystemC TLM-2.0 DRAM subsystem design-space exploration | Mature | [tukl-msd/DRAMSys](https://github.com/tukl-msd/DRAMSys) | BSD-3-Clause (permissive) |
-| Tool | BookSim 2 | Cycle-accurate interconnection network simulator | Mature (last push 2024-06) | [booksim/booksim2](https://github.com/booksim/booksim2) | BSD-3-Clause (permissive) |
 | Tool | ASTRA-sim | Distributed AI training and scale-up/scale-out fabric simulator | In development | [astra-sim/astra-sim](https://github.com/astra-sim/astra-sim) | MIT (permissive) |
 | Tool | ns-3 | Discrete-event network simulator for fabrics and protocols | Production | [nsnam/ns-3-dev-git](https://github.com/nsnam/ns-3-dev-git) | GPL-2.0 (strong copyleft) |
-| Tool | htsim (UEC) | Packet-level simulator from the Ultra Ethernet Consortium | In development | [ultraethernet/uet-htsim](https://github.com/ultraethernet/uet-htsim) | BSD-2-Clause (permissive) |
+| Tool | DRAMsim3 | Cycle-accurate DRAM simulator with thermal model | Mature (last push 2024-08) | [umd-memsys/DRAMsim3](https://github.com/umd-memsys/DRAMsim3) | MIT (permissive) |
+| Tool | BookSim 2 | Cycle-accurate interconnection network simulator | Mature (last push 2024-06) | [booksim/booksim2](https://github.com/booksim/booksim2) | BSD-3-Clause (permissive) |
 
 ## AI accelerator modeling
 
@@ -71,9 +71,9 @@
 | Tool | SCALE-Sim | Cycle-accurate systolic array simulator | Mature | [scalesim-project/SCALE-Sim](https://github.com/scalesim-project/SCALE-Sim) | MIT (permissive) |
 | Tool | ZigZag | Accelerator architecture and mapping design-space exploration | In development | [KULeuven-MICAS/zigzag](https://github.com/KULeuven-MICAS/zigzag) | MIT (permissive) |
 | Tool | Stream | Multi-core accelerator scheduling exploration on top of ZigZag | Research | [KULeuven-MICAS/stream](https://github.com/KULeuven-MICAS/stream) | MIT (permissive) |
+| Tool | ONNXim | Fast cycle-level multi-core NPU simulator that takes ONNX models | Research | [PSAL-POSTECH/ONNXim](https://github.com/PSAL-POSTECH/ONNXim) | MIT (permissive) |
 | Tool | MAESTRO | Analytical dataflow cost model | Research (last push 2024-04) | [maestro-project/maestro](https://github.com/maestro-project/maestro) | MIT (permissive) |
 | Tool | NeuroSim | Circuit-to-system model for compute-in-memory accelerators | Research (last push 2024-02) | [neurosim/DNN_NeuroSim_V2.1](https://github.com/neurosim/DNN_NeuroSim_V2.1) | CC-BY-NC-4.0 (non-commercial) |
-| Tool | ONNXim | Fast cycle-level multi-core NPU simulator that takes ONNX models | Research | [PSAL-POSTECH/ONNXim](https://github.com/PSAL-POSTECH/ONNXim) | MIT (permissive) |
 | Tool | McPAT | Power, area and timing model for multicore processors | Mature (last push 2020-08) | [HewlettPackard/mcpat](https://github.com/HewlettPackard/mcpat) | BSD-3-Clause (permissive) |
 | Tool | CACTI | Cache, SRAM and DRAM access time, power and area model; still the usual reference | Mature (last push 2024-06) | [HewlettPackard/cacti](https://github.com/HewlettPackard/cacti) | Custom permissive (HP) (permissive) |
 

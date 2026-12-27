@@ -52,20 +52,20 @@
 | Tool | riscv-arch-test | Official RISC-V architectural certification tests | Production | [riscv/riscv-arch-test](https://github.com/riscv/riscv-arch-test) | Apache-2.0 (permissive) |
 | Tool | riscv-tests | Basic ISA unit tests and benchmarks | Mature | [riscv-software-src/riscv-tests](https://github.com/riscv-software-src/riscv-tests) | BSD-3-Clause (permissive) |
 | Tool | riscv-formal | Formal verification framework for RISC-V cores through RVFI | Mature | [YosysHQ/riscv-formal](https://github.com/YosysHQ/riscv-formal) | ISC (permissive) |
-| Tool | FORCE-RISCV | Instruction sequence generator, originally from Futurewei | Mature (last push 2023-10) | [openhwfoundation/force-riscv](https://github.com/openhwfoundation/force-riscv) | Apache-2.0 (permissive) |
 | Tool | DiffTest | Co-simulation framework used for XiangShan | Production | [OpenXiangShan/difftest](https://github.com/OpenXiangShan/difftest) | MulanPSL-2.0 (permissive) |
-| Tool | Cascade | CPU fuzzer that builds long valid programs | Research (last push 2024-08) | [comsec-group/cascade-artifacts](https://github.com/comsec-group/cascade-artifacts) | None stated (ask the author) (no license) |
 | Tool | RVVI | RISC-V Verification Interface standard for connecting cores to testbenches | Mature | [riscv-verification/RVVI](https://github.com/riscv-verification/RVVI) | None stated (ask the author) (no license) |
+| Tool | FORCE-RISCV | Instruction sequence generator, originally from Futurewei | Mature (last push 2023-10) | [openhwfoundation/force-riscv](https://github.com/openhwfoundation/force-riscv) | Apache-2.0 (permissive) |
+| Tool | Cascade | CPU fuzzer that builds long valid programs | Research (last push 2024-08) | [comsec-group/cascade-artifacts](https://github.com/comsec-group/cascade-artifacts) | None stated (ask the author) (no license) |
 
 ## Formal and equivalence checking
 
 | IP/Tool | Name | Description | Maturity | Link | LicenseType |
 |---|---|---|---|---|---|
+| Tool | Kepler Formal | Logic equivalence checking for implementation netlists | In development | [keplertech/kepler-formal](https://github.com/keplertech/kepler-formal) | Apache-2.0 (permissive) |
 | Tool | SymbiYosys (sby) | Front-end for formal property checking with Yosys | Production | [YosysHQ/sby](https://github.com/YosysHQ/sby) | ISC (permissive) |
 | Tool | EQY | Equivalence checking with Yosys | In development | [YosysHQ/eqy](https://github.com/YosysHQ/eqy) | ISC (permissive) |
 | Tool | MCY | Mutation coverage for testbench quality | In development | [YosysHQ/mcy](https://github.com/YosysHQ/mcy) | ISC (permissive) |
 | Tool | ABC | Logic synthesis and formal equivalence and model checking engine | Production | [berkeley-abc/abc](https://github.com/berkeley-abc/abc) | Custom permissive (UC Berkeley) (permissive) |
-| Tool | Kepler Formal | Logic equivalence checking for implementation netlists | In development | [keplertech/kepler-formal](https://github.com/keplertech/kepler-formal) | Apache-2.0 (permissive) |
 | Tool | Pono | SMT-based model checker | In development | [stanford-centaur/pono](https://github.com/stanford-centaur/pono) | BSD-3-Clause (permissive) |
 | Tool | AVR | Word-level hardware model checker | Research | [aman-goel/avr](https://github.com/aman-goel/avr) | GPL-3.0 (strong copyleft) |
 | Tool | EBMC / hw-cbmc | Bounded and unbounded model checking with SystemVerilog assertions | In development | [diffblue/hw-cbmc](https://github.com/diffblue/hw-cbmc) | BSD-3-Clause (permissive) |
